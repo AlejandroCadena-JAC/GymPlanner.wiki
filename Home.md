@@ -16,3 +16,7 @@ goals!
 | [About Us](About-Us) | Information About Us |
 
 ## **Coordination Plan**
+We will mostly be communicating through Discord.
+This is a way that gives us the ability to work independently while also being able to talk with the other members of the team.
+There will be regular updates during the time dedicate to work.
+These updates will let us know if we are ahead or behind schedule. 
