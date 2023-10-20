@@ -1,4 +1,4 @@
-# My App Wiki
+# GymPlanner
 
 - [Home](Home)
 - [Program Planner](Program-Planner)
