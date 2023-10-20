@@ -19,27 +19,27 @@ The calendar will allow the user to go back and analyze their past data to see t
 
 <details name="day7">
   <summary>Day 7</summary>
-  - **Bench Press:** 3 sets of 10 reps, 315lbs
-  - **Chest Press:** 3 sets of 12 reps, 405lbs
-  - **Machine Fly:** 3 sets of 12 reps, 250lbs
-  - **Tricep Pushdown:** 3 sets of 12 reps, 230lbs
-  - **Tricep Extension:** 3 sets of 12 reps, 75lbs
+  - **Bench Press:** 3 sets of 10 reps, 315lbs <br>
+  - **Chest Press:** 3 sets of 12 reps, 405lbs <br>
+  - **Machine Fly:** 3 sets of 12 reps, 250lbs <br>
+  - **Tricep Pushdown:** 3 sets of 12 reps, 230lbs <br>
+  - **Tricep Extension:** 3 sets of 12 reps, 75lbs <br>
 </details>
 
 <details name="day18">
   <summary>Day 18</summary>
-  - **Weighted Pull-Up:** 3 sets of 10 reps, +135lbs
-  - **Barbell Rows:** 3 sets of 12 reps, 315lbs
-  - **Dumbbell Curls:** 3 sets of 12 reps, 115lbs
-  - **Lat Pulldown:** 3 sets of 12 reps, 290lbs
-  - **Face Pulls:** 3 sets of 15 reps, 225lbs
+  - **Weighted Pull-Up:** 3 sets of 10 reps, +135lbs <br>
+  - **Barbell Rows:** 3 sets of 12 reps, 315lbs <br>
+  - **Dumbbell Curls:** 3 sets of 12 reps, 115lbs <br>
+  - **Lat Pulldown:** 3 sets of 12 reps, 290lbs <br>
+  - **Face Pulls:** 3 sets of 15 reps, 225lbs <br>
 </details>
 
 <details name="day20">
   <summary>Day 20</summary>
-  - **Squats:** 4 sets of 10 reps, 405lbs
-  - **Lunges:** 3 sets of 12 reps per leg, 120lbs
-  - **Leg Press:** 3 sets of 12 reps, 725lbs
-  - **Romanian Deadlifts:** 3 sets of 10 reps, 515lbs
-  - **Calf Raises:** 4 sets of 15 reps, 725lbs
+  - **Squats:** 4 sets of 10 reps, 405lbs <br>
+  - **Lunges:** 3 sets of 12 reps per leg, 120lbs <br>
+  - **Leg Press:** 3 sets of 12 reps, 725lbs <br>
+  - **Romanian Deadlifts:** 3 sets of 10 reps, 515lbs <br>
+  - **Calf Raises:** 4 sets of 15 reps, 725lbs <br>
 </details>
