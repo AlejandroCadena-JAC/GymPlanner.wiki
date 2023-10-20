@@ -14,3 +14,5 @@ goals!
 | [Calendar](Calendar) | Shows all the workouts the user has done in the past month |
 | [Progress Tracker](Progress-Tracker) | Shows the progress of the user on their goal also provides suggestions to achieve that goal|
 | [About Us](About-Us) | Information About Us |
+
+## **Coordination Plan**
