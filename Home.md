@@ -10,6 +10,6 @@ goals!
 |Pages| Rough Features |
 | -------| ----------- |
 | [Main Page](Home) | Welcomes user and lets page be selected |
-| [Program Planner](Program_Planner) | Lets the user plan their program for the day |
+| [Program Planner](Program-Planner) | Lets the user plan their program for the day |
 | [Calendar](Calendar) | Shows all the workouts the user has done in the past month |
-| [Progress Tracker](Progress_Tracker) | Shows the progress of the user on their goal also provides suggestions to achieve that goal|
+| [Progress Tracker](Progress-Tracker) | Shows the progress of the user on their goal also provides suggestions to achieve that goal|
