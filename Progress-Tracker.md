@@ -15,7 +15,7 @@ The progress tracker is what will let out user be able to see in a graph form th
 | Day 5   | 130                 |
 
 ### **Progress is never linear, sometimes you plateau and need help**
-The progress tracker is her to help you with plateaus as well
+The progress tracker is here to help you with plateaus as well.
 
 Example:
 
@@ -25,6 +25,8 @@ Example:
   - Tempo Squats
   - Pin Squats
   - Pause Squats
+  - Bulgarian Split Squats
+
 </details>
 <details>
   <summary>Bench Press</summary>
