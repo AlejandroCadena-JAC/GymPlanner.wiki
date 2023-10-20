@@ -1,7 +1,10 @@
 Welcome to the GymPlanner wiki!
-
+by - Alejandro, Carson, Noah
 
 # **Gym Planner**
+
+The Gym Planner is essentially as the name entails, it is a tool designed to help you achieve your fitness related 
+goals!
 ## **Main Features**
 
 |Pages| Rough Features |
