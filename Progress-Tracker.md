@@ -29,18 +29,20 @@ Example:
 
 </details>
 <details>
-  <summary>Bench Press</summary>
+  <summary>Chest Exercises</summary>
   
   - Larsen Press
   - Pause Bench Press
   - Dumbbell Press
+  - Chest Fly
 </details>
 <details>
-  <summary>Deadlift</summary>
+  <summary>Back Exercises</summary>
   
   - Paused Deadlift
   - Romanian Deadlift
-  - Lat pulldown
+  - Lat Pulldown
+  - Bent Over Rows
 </details>
 
 
