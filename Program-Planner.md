@@ -4,9 +4,9 @@ The Program Planner is a tool to empower the user to create a workout routine in
 
 ### What Can You Do with the Program Planner?
 
-**Plan Your Routine**: You get to decide what it is you want to do for the day for how many reps & sets!
+-**Plan Your Routine**: You get to decide what it is you want to do for the day for how many reps & sets!
 
-**Set Your Goals**: Tailor your program according to your fitness objectives, no matter your fitness needs.
+-**Set Your Goals**: Tailor your program according to your fitness objectives, no matter your fitness needs.
 
 ### Sample Workout Plan
 
