@@ -11,12 +11,12 @@ goals!
 | -------| ----------- |
 | [Main Page](Home) | Welcomes user and lets page be selected |
 | [Program Planner](Program-Planner) | Lets the user plan their program for the day |
-| [Calendar](Calendar) | Shows all the workouts the user has done in the past month |
+| [Calendar](Calendar) | Displays all the workouts the user has done in the past month |
 | [Progress Tracker](Progress-Tracker) | Shows the progress of the user on their goal also provides suggestions to achieve that goal|
 | [About Us](About-Us) | Information About Us |
 
 ## **Coordination Plan**
 We will mostly be communicating through Discord.
-This is a way that gives us the ability to work independently while also being able to talk with the other members of the team.
-There will be regular updates during the time dedicate to work.
-These updates will let us know if we are ahead or behind schedule. 
+This is a way that provides us with the ability to work independently while also being able to communicate with other members of the team. <br>
+There will be regular updates during the time dedicated to work &
+these updates will let us know if we are ahead or behind schedule. 
