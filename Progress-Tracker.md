@@ -31,6 +31,14 @@ Example:
   
   - Larsen Press
   - Pause Bench Press
-  - 
+  - Dumbbell Press
 </details>
+<details>
+  <summary>Deadlift</summary>
+  
+  - Paused Deadlift
+  - Romanian Deadlift
+  - Lat pulldown
+</details>
+
 
