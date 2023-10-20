@@ -17,6 +17,7 @@ goals!
 
 ## **Coordination Plan**
 We will mostly be communicating through Discord.
-This is a way that provides us with the ability to work independently while also being able to communicate with other members of the team. <br>
+This is a way that provides us with the ability to work independently while also being able to communicate with other members of the team.
+ <br> <br>
 There will be regular updates during the time dedicated to work &
 these updates will let us know if we are ahead or behind schedule. 
