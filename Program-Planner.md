@@ -12,12 +12,12 @@ The Program Planner is a tool to empower the user to create a workout routine in
 
 Here's an example of a workout plan using the Program Planner:
 
-| **Routine**          | **Reps** | **Sets** |
-| --------------------- | -------  | -------  |
-| Flat Bench Press     | 8        | 3       |
-| Chest Press          | 12       | 3       |
-| Machine Fly          | 12       | 3       |
-| Tricep Pushdown      | 12       | 3       |
-| Tricep Extension     | 10       | 3       |
+| **Routine**          | **Reps** | **Sets** | **Weight** |
+| --------------------- | -------  | -------  | ------ |
+| Flat Bench Press     | 8        | 3       | 315lbs |
+| Chest Press          | 12       | 3       | 225lbs |
+| Machine Fly          | 12       | 3       | 205lbs |
+| Tricep Pushdown      | 12       | 3       | 315lbs |
+| Tricep Extension     | 10       | 3       | 210lbs |
 
 \*This is simply a sample, please, go with a routine that suits your needs!*
