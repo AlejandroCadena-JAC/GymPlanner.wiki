@@ -9,7 +9,7 @@ goals!
 
 |Pages| Rough Features |
 | -------| ----------- |
-| Main Page | Welcomes user and lets page be selected |
+| [Main Page](Home) | Welcomes user and lets page be selected |
 | Program Planner | Lets the user plan their program for the day |
 | Calendar | Shows all the workouts the user has done in the past month |
 | Progress Tracker | Shows the progress of the user on their goal also provides suggestions to achieve that goal|
