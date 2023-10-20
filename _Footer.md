@@ -1,0 +1,1 @@
+### Copyright owned by developers of Gym Planner
