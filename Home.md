@@ -30,7 +30,7 @@ After the meetings we will have a clear idea of where we are & this will let us 
 ## **What happened?**
 After reviewing our milestones and requirements, we noticed that we would need to make an entire game plan to revamp the application to meet the standards.
 This revamp will be a soft reorganization of our pages to fit in accordance with our requirements. 
-
+Noah also made a typo
 ## **The game plan**
 
  - Class and screen revamping (overhaul to respect requirements)
