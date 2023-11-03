@@ -24,3 +24,5 @@ these updates will let us know if we are on track with our schedule.
 <br> <br>
 The meetings will be held once on every Friday to have a general update about everyone's progress.
 After the meetings we will have a clear idea of where we are & this will let us know if members have the time to help the others around them if needed.
+***
+##
