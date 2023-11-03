@@ -25,4 +25,14 @@ these updates will let us know if we are on track with our schedule.
 The meetings will be held once on every Friday to have a general update about everyone's progress.
 After the meetings we will have a clear idea of where we are & this will let us know if members have the time to help the others around them if needed.
 ***
-## **Initial Overhaul Game Plan**
+# **Initial Overhaul Game Plan**
+
+## **What happened?**
+After reviewing our milestones and requirements, we noticed that we would need to make an entire game plan to revamp the application to meet the standards.
+This revamp will be a soft reorganization of our pages to fit in accordance with our requirements. 
+
+## **The game plan**
+
+ - Class and screen revamping (overhaul to respect requirements)
+ - Iron out milestones to have more detailed instructions
+ - Work around the new requirements and milestone and respect their timelines
