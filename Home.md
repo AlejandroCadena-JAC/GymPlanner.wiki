@@ -10,8 +10,8 @@ goals!
 |Pages| Rough Features |
 | -------| ----------- |
 | [Program Planner](Program-Planner) | Lets the user plan their program for the day |
-| [Calendar](Calendar) | Displays all the workouts the user has done in the past month |
-| [Progress Tracker](Progress-Tracker) | Shows the progress of the user on their goal also provides suggestions to achieve that goal|
+| [Calendar](Calendar) | Displays your to-do's for the day! |
+| [Notes](Progress-Tracker) | Shows the progress of the user on their goal also provides suggestions to achieve that goal|
 | [Design](Design) | Our design plan |
 | [About Us](About-Us) | Information About Us |
 
