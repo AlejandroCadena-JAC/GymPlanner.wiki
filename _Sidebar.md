@@ -3,6 +3,6 @@
 - [Home](Home)
 - [Program Planner](Program-Planner)
 - [Calendar](calendar)
-- [Progress Tracker](Progress-Tracker)
+- [Notes](Notes)
 - [Design](Design)
 - [About Us](About-Us)
