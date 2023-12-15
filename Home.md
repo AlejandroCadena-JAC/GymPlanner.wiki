@@ -11,7 +11,7 @@ goals!
 | -------| ----------- |
 | [Program Planner](Program-Planner) | Lets the user plan their program for the day |
 | [Calendar](Calendar) | Displays your to-do's for the day! |
-| [Notes](Progress-Tracker) | Do you have a lot on your mind? Track your goals with Notes! |
+| [Notes](Notes) | Do you have a lot on your mind? Track your goals with Notes! |
 | [Design](Design) | Our design plan |
 | [About Us](About-Us) | Information About Us |
 
