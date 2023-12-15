@@ -11,7 +11,7 @@ goals!
 | -------| ----------- |
 | [Program Planner](Program-Planner) | Lets the user plan their program for the day |
 | [Calendar](Calendar) | Displays your to-do's for the day! |
-| [Notes](Progress-Tracker) | Shows the progress of the user on their goal also provides suggestions to achieve that goal|
+| [Notes](Progress-Tracker) | Do you have a lot on your mind? Track your goals with Notes! |
 | [Design](Design) | Our design plan |
 | [About Us](About-Us) | Information About Us |
 
@@ -22,17 +22,17 @@ This is a way that provides us with the ability to work independently while also
 There will be regular updates during the time dedicated to work &
 these updates will let us know if we are on track with our schedule. 
 <br> <br>
-The meetings will be held once on every Friday to have a general update about everyone's progress.
+The meetings will be held every Friday to have get general update about everyone's progress.
 After the meetings we will have a clear idea of where we are & this will let us know if members have the time to help the others around them if needed.
 ***
 # **Initial Overhaul Game Plan**
 
 ## **What happened?**
-After reviewing our milestones and requirements, we noticed that we would need to make an entire game plan to revamp the application to meet the standards.
-This revamp will be a soft reorganization of our pages to fit in accordance with our requirements. 
-Noah also made a typo
+
+Due to an issue with time-management and conflicting schedules, we weren't able to make as much progress as we would have liked to. While we are 
+satisfied with our app, it may lack in certain requirements.
+
 ## **The game plan**
 
- - Class and screen revamping (overhaul to respect requirements)
- - Iron out milestones to have more detailed instructions
- - Work around the new requirements and milestone and respect their timelines
+For extended progress, we plan on continuing to improve upon the visual aspect of our app. Finding nicer UI elements is always an enjoyable aspect 
+of app development and it entices the user to keep coming back!
